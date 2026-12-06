@@ -49,13 +49,21 @@ class Gaydor05:
 
 ---
 
+### Featured Projects
+
+| Project | Description | Links |
+|---|---|---|
+| **[BlendTweaks Studio Render](https://github.com/enesbagra39-del/BlendTweaks-Studio-Render)** | One-click Blender 4.2+ studio render pack: hero shot, 5 angles, clay+wireframe, UV checker & 360° turntable. | [Download v1.0.0](https://github.com/enesbagra39-del/BlendTweaks-Studio-Render/releases/tag/v1.0.0) • [Gumroad](https://gaydor05.gumroad.com/) |
+
+---
+
 ### Roadmap
 
 | Stage | Mission | Status |
 |---|---|---|
 | **01** | Lock down privacy & clean up the lab | Done |
-| **02** | Ship first wave of public fun projects | In Progress |
-| **03** | Open-source 3D tools, sims & interactive demos | Coming Soon |
+| **02** | Ship first public Blender 4.2+ Extension (`BlendTweaks Studio Render`) | Live! |
+| **03** | More open-source 3D tools, sims & interactive demos | In Progress |
 
 ---
 
