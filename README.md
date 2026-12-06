@@ -6,6 +6,7 @@
   <img src="https://img.shields.io/badge/Status-Building%20Cool%20Stuff-00F5D4?style=for-the-badge&logo=rocket&logoColor=0f172a" />
   <img src="https://img.shields.io/badge/3D%20Designer-Blender%20%E2%80%A2%20CAD-F5792A?style=for-the-badge&logo=blender&logoColor=white" />
   <img src="https://img.shields.io/badge/Vibe-Chaos%20Driven%20Dev-ff007f?style=for-the-badge&logo=sparkles&logoColor=white" />
+  <a href="https://gaydor05.gumroad.com/" target="_blank"><img src="https://img.shields.io/badge/Gumroad-Add--ons%20%26%20Support-FF90E8?style=for-the-badge&logo=gumroad&logoColor=0f172a" /></a>
 </p>
 
 </div>
