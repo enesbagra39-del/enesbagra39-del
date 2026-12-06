@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Gaydor05&fontSize=72&fontColor=00F5D4&animation=fadeIn&fontAlignY=38&desc=3D%20Design%20%26%20CAD%20%E2%80%A2%20Physics%20Sims%20%E2%80%A2%20AI%20Experiments&descAlignY=62&descColor=E2E8F0" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Gaydor05&fontSize=72&fontColor=00F5D4&animation=fadeIn&fontAlignY=38&desc=3D%20Design%20%E2%80%A2%20CAD%20%E2%80%A2%20Physics%20Sims%20%E2%80%A2%20AI&descAlignY=58&descColor=E2E8F0" width="100%" />
 
 <p>
   <img src="https://img.shields.io/badge/Status-Building%20Cool%20Stuff-00F5D4?style=for-the-badge&logo=rocket&logoColor=0f172a" />
