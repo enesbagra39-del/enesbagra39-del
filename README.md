@@ -53,7 +53,7 @@ class Gaydor05:
 
 | Project | Description | Links |
 |---|---|---|
-| **[BlendTweaks Studio Render](https://github.com/enesbagra39-del/BlendTweaks-Studio-Render)** | One-click Blender 4.2+ studio render pack: hero shot, 5 angles, clay+wireframe, UV checker & 360° turntable. | [Download v1.0.0](https://github.com/enesbagra39-del/BlendTweaks-Studio-Render/releases/tag/v1.0.0) • [Gumroad](https://gaydor05.gumroad.com/) |
+| **[BlendTweaks Studio Render](https://github.com/enesbagra39-del/BlendTweaks-Studio-Render)** | One-click Blender 4.2+ studio render pack: hero shot, 5 angles, clay+wireframe, UV checker & 360° turntable. | [Download Latest](https://github.com/enesbagra39-del/BlendTweaks-Studio-Render/releases/latest) • [Gumroad](https://gaydor05.gumroad.com/) |
 
 ---
 
